@@ -1,0 +1,1 @@
+Una volta che il programma viene lanciato viene caricata la prima scena,con il menù di avvio con un pulsante con scritto START,per chiudere il programma e necessario cliccare sulla x per chiudere sia la partita che il programma,i pusanti vengono usati anche per muoversi nelle varie scene.
